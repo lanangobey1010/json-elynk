@@ -1,0 +1,274 @@
+{
+  "id": "13",
+  "type": "div",
+  "children": [
+    {
+      "id": "story-header-container",
+      "type": "div",
+      "style": {
+        "width": "100%",
+        "maxWidth": "100%",
+        "textAlign": "left",
+        "marginBottom": "28px"
+      },
+      "children": [
+        {
+          "id": "story-subtitle",
+          "type": "h2",
+          "style": {
+            "color": "#9ca3af",
+            "margin": "0 0 6px 0",
+            "fontSize": "11px",
+            "fontFamily": "var(--font-sub, sans-serif)",
+            "fontWeight": "700",
+            "letterSpacing": "2px",
+            "textTransform": "uppercase"
+          },
+          "props": {
+            "data": "{{sub_title}}"
+          },
+          "animation": {
+            "to": {
+              "y": "0%",
+              "ease": "power2.out",
+              "opacity": 1,
+              "duration": 0.7
+            },
+            "from": {
+              "y": "100%",
+              "opacity": 0
+            },
+            "preset": "slide-up",
+            "enabled": true,
+            "scrollTrigger": {
+              "scrub": false,
+              "start": "top 80%",
+              "toggleActions": "play none none reverse"
+            }
+          }
+        },
+        {
+          "id": "story-title",
+          "type": "h1",
+          "style": {
+            "color": "#4d5b43",
+            "margin": "0",
+            "fontSize": "34px",
+            "fontFamily": "var(--font-head, sans-serif)",
+            "fontWeight": "800",
+            "lineHeight": "1.1",
+            "letterSpacing": "1px",
+            "textTransform": "uppercase"
+          },
+          "props": {
+            "data": "{{title}}"
+          },
+          "animation": {
+            "to": {
+              "y": "0%",
+              "ease": "power2.out",
+              "opacity": 1,
+              "duration": 0.7
+            },
+            "from": {
+              "y": "100%",
+              "opacity": 0
+            },
+            "preset": "slide-up",
+            "enabled": true,
+            "scrollTrigger": {
+              "scrub": false,
+              "start": "top 80%",
+              "toggleActions": "play none none reverse"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "list-story",
+      "type": "div",
+      "style": {
+        "width": "100%",
+        "display": "flex",
+        "maxWidth": "100%",
+        "boxSizing": "border-box",
+        "flexDirection": "column"
+      },
+      "children": [
+        {
+          "id": "story-ticket-wrapper",
+          "type": "div",
+          "style": {
+            "width": "100%",
+            "maxWidth": "100%",
+            "position": "relative",
+            "boxSizing": "border-box",
+            "marginBottom": "36px"
+          },
+          "children": [
+            {
+              "id": "story-ticket-shadow",
+              "type": "div",
+              "style": {
+                "top": "12px",
+                "left": "10px",
+                "width": "100%",
+                "height": "100%",
+                "zIndex": "0",
+                "position": "absolute",
+                "backgroundColor": "#d9ded9"
+              }
+            },
+            {
+              "id": "story-ticket-card",
+              "type": "div",
+              "style": {
+                "width": "100%",
+                "border": "1px solid #e5dccf",
+                "zIndex": "1",
+                "overflow": "hidden",
+                "position": "relative",
+                "boxSizing": "border-box",
+                "backgroundColor": "#fdfbf7"
+              },
+              "children": [
+                {
+                  "id": "story-watermark-bg",
+                  "type": "div",
+                  "style": {
+                    "top": "15px",
+                    "color": "rgba(77, 91, 67, 0.1)",
+                    "right": "-10px",
+                    "width": "180px",
+                    "zIndex": "0",
+                    "fontSize": "54px",
+                    "position": "absolute",
+                    "textAlign": "right",
+                    "fontWeight": "900",
+                    "lineHeight": "0.9",
+                    "letterSpacing": "2px",
+                    "pointerEvents": "none",
+                    "textTransform": "uppercase"
+                  },
+                  "props": {
+                    "data": "OUR STORY"
+                  }
+                },
+                {
+                  "id": "story-content-body",
+                  "type": "div",
+                  "style": {
+                    "gap": "16px",
+                    "width": "100%",
+                    "zIndex": "1",
+                    "display": "flex",
+                    "padding": "26px 22px",
+                    "position": "relative",
+                    "boxSizing": "border-box",
+                    "alignItems": "flex-start"
+                  },
+                  "animation": {
+                    "to": {
+                      "y": "0%",
+                      "ease": "power2.out",
+                      "opacity": 1,
+                      "duration": 0.7
+                    },
+                    "from": {
+                      "y": "100%",
+                      "opacity": 0
+                    },
+                    "preset": "slide-up",
+                    "enabled": true,
+                    "scrollTrigger": {
+                      "scrub": false,
+                      "start": "top 80%",
+                      "toggleActions": "play none none reverse"
+                    }
+                  },
+                  "children": [
+                    {
+                      "id": "story-number",
+                      "type": "span",
+                      "style": {
+                        "color": "#4d5b43",
+                        "fontSize": "34px",
+                        "minWidth": "38px",
+                        "fontFamily": "var(--font-head, sans-serif)",
+                        "fontWeight": "800",
+                        "lineHeight": "1"
+                      },
+                      "props": {
+                        "data": "{{sub_judul_story}}"
+                      }
+                    },
+                    {
+                      "id": "story-details",
+                      "type": "div",
+                      "style": {
+                        "flex": "1",
+                        "display": "flex",
+                        "flexDirection": "column"
+                      },
+                      "children": [
+                        {
+                          "id": "story-chapter",
+                          "type": "span",
+                          "style": {
+                            "color": "#9ca3af",
+                            "fontSize": "11px",
+                            "fontFamily": "var(--font-sub, sans-serif)",
+                            "fontWeight": "700",
+                            "marginBottom": "4px",
+                            "letterSpacing": "1.5px",
+                            "textTransform": "uppercase"
+                          },
+                          "props": {
+                            "data": "CHAPTER {{sub_judul_story}}"
+                          }
+                        },
+                        {
+                          "id": "story-judul",
+                          "type": "h3",
+                          "style": {
+                            "color": "#4d5b43",
+                            "margin": "0 0 8px 0",
+                            "fontSize": "20px",
+                            "fontFamily": "var(--font-head, sans-serif)",
+                            "fontWeight": "800",
+                            "lineHeight": "1.1",
+                            "letterSpacing": "0.5px",
+                            "textTransform": "uppercase"
+                          },
+                          "props": {
+                            "data": "{{judul_story}}"
+                          }
+                        },
+                        {
+                          "id": "story-desc",
+                          "type": "p",
+                          "style": {
+                            "color": "#374151",
+                            "margin": "0",
+                            "fontSize": "13px",
+                            "textAlign": "left",
+                            "fontFamily": "var(--font-desc, sans-serif)",
+                            "lineHeight": "1.6"
+                          },
+                          "props": {
+                            "data": "{{deskripsi_story}}"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "id": "8",
+  "type": "div",
+  "children": [
+    {
+      "id": "bride-card",
+      "type": "div",
+      "style": {
+        "width": "90%",
+        "border": "1px solid #d8d2c4",
+        "margin": "0 auto",
+        "display": "flex",
+        "maxWidth": "400px",
+        "boxSizing": "border-box",
+        "flexDirection": "column",
+        "backgroundColor": "transparent"
+      },
+      "children": [
+        {
+          "id": "bride-name-container",
+          "type": "div",
+          "style": {
+            "padding": "24px 16px",
+            "textAlign": "center",
+            "borderBottom": "1px solid #d8d2c4"
+          },
+          "children": [
+            {
+              "id": "bride-nama",
+              "type": "h1",
+              "style": {
+                "color": "#d8d2c4",
+                "width": "100%",
+                "margin": "0",
+                "fontSize": "28px",
+                "wordWrap": "break-word",
+                "fontFamily": "var(--font-head)",
+                "lineHeight": "1.2",
+                "letterSpacing": "2px",
+                "textTransform": "uppercase"
+              },
+              "props": {
+                "data": "{{nama_wanita}}"
+              },
+              "animation": {
+                "to": {
+                  "ease": "power2.out",
+                  "scale": 1,
+                  "opacity": 1,
+                  "duration": 1
+                },
+                "from": {
+                  "scale": 0.7,
+                  "opacity": 0
+                },
+                "preset": "zoom-in",
+                "enabled": true,
+                "scrollTrigger": {
+                  "scrub": false,
+                  "start": "top 80%",
+                  "toggleActions": "play none none reverse"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "bride-foto-container",
+          "type": "div",
+          "style": {
+            "display": "flex",
+            "padding": "0",
+            "justifyContent": "center"
+          },
+          "children": [
+            {
+              "id": "bride-foto",
+              "type": "img",
+              "style": {
+                "width": "100%",
+                "height": "400px",
+                "display": "block",
+                "objectFit": "cover",
+                "borderRadius": "160px 160px 0 0"
+              },
+              "props": {
+                "alt": "Foto Wanita",
+                "src": "{{foto_wanita}}"
+              },
+              "animation": {
+                "to": {
+                  "y": 0,
+                  "ease": "power2.out",
+                  "opacity": 1,
+                  "duration": 1
+                },
+                "from": {
+                  "y": 60,
+                  "opacity": 0
+                },
+                "preset": "fade-up",
+                "enabled": true,
+                "scrollTrigger": {
+                  "scrub": false,
+                  "start": "top 80%",
+                  "toggleActions": "play none none reverse"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "bride-details-container",
+          "type": "div",
+          "style": {
+            "gap": "16px",
+            "display": "flex",
+            "padding": "20px 16px 24px 16px",
+            "borderTop": "1px solid #d8d2c4",
+            "textAlign": "center",
+            "alignItems": "center",
+            "flexDirection": "column"
+          },
+          "children": [
+            {
+              "id": "bride-detail",
+              "type": "div",
+              "style": {
+                "color": "var(--primaryColor)",
+                "width": "100%",
+                "fontSize": "15px",
+                "wordWrap": "break-word",
+                "fontFamily": "var(--font-desc)",
+                "lineHeight": "1.5"
+              },
+              "props": {
+                "data": "{{detail_wanita}}"
+              },
+              "animation": {
+                "to": {
+                  "ease": "power2.out",
+                  "scale": 1,
+                  "opacity": 1,
+                  "duration": 1
+                },
+                "from": {
+                  "scale": 0.7,
+                  "opacity": 0
+                },
+                "preset": "zoom-in",
+                "enabled": true,
+                "scrollTrigger": {
+                  "scrub": false,
+                  "start": "top 80%",
+                  "toggleActions": "play none none reverse"
+                }
+              }
+            },
+            {
+              "id": "bride-instagram",
+              "type": "a",
+              "style": {
+                "gap": "8px",
+                "color": "var(--headingColor)",
+                "display": "inline-flex",
+                "padding": "8px 20px",
+                "fontSize": "13px",
+                "alignItems": "center",
+                "fontFamily": "sans-serif",
+                "fontWeight": "600",
+                "borderRadius": "24px",
+                "justifyContent": "center",
+                "textDecoration": "none",
+                "backgroundColor": "#d8d2c4"
+              },
+              "props": {
+                "data": "<div style='display:flex; align-items:center; gap:6px;'><svg style='width:16px; height:16px; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round;' viewBox='0 0 24 24'><rect x='2' y='2' width='20' height='20' rx='5' ry='5'></rect><path d='M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z'></path><line x1='17.5' y1='6.5' x2='17.51' y2='6.5'></line></svg><span>{{instagram_wanita}}</span></div>",
+                "href": "https://instagram.com/{{instagram_wanita}}",
+                "target": "_blank"
+              },
+              "animation": {
+                "to": {
+                  "ease": "power2.out",
+                  "scale": 1,
+                  "opacity": 1,
+                  "duration": 1
+                },
+                "from": {
+                  "scale": 0.7,
+                  "opacity": 0
+                },
+                "preset": "zoom-in",
+                "enabled": true,
+                "scrollTrigger": {
+                  "scrub": false,
+                  "start": "top 80%",
+                  "toggleActions": "play none none reverse"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

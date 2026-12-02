@@ -1,0 +1,31 @@
+{
+  "base": {
+    "styles": {
+      "width": "100%",
+      "position": "relative",
+      "height": "auto",
+      "minHeight": "45vh",
+      "overflow": "hidden",
+      "background": "url('https://cdn.elynk.co/media/upload/1792738229_DeckUndanganWisudatoVendor2.png') center / cover no-repeat",
+      "backgroundColor": "#3b5b4f",
+      "zIndex": "1"
+    }
+  },
+  "overlay": {
+    "styles": {
+      "position": "relative",
+      "width": "100%",
+      "height": "auto",
+      "display": "flex",
+      "flexDirection": "column",
+      "justifyContent": "flex-start",
+      "alignItems": "center",
+      "padding": "40px 20px 40px 20px",
+      "boxSizing": "border-box",
+      "textAlign": "center",
+      "color": "var(--secondaryColor)",
+      "zIndex": "20"
+    }
+  },
+  "ornaments": []
+}

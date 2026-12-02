@@ -1,0 +1,436 @@
+{
+  "id": "10",
+  "type": "div",
+  "children": [
+    {
+      "id": "event-title",
+      "type": "h1",
+      "style": {
+        "color": "var(--paragraphColor)",
+        "fontSize": "38px",
+        "fontStyle": "italic",
+        "textAlign": "center",
+        "fontFamily": "var(--font-head)",
+        "fontWeight": "600",
+        "marginBottom": "12px"
+      },
+      "props": {
+        "data": "{{title}}"
+      },
+      "animation": {
+        "to": {
+          "y": 0,
+          "ease": "power2.out",
+          "opacity": 1,
+          "duration": 1
+        },
+        "from": {
+          "y": 40,
+          "opacity": 0
+        },
+        "preset": "fade-up",
+        "enabled": true,
+        "scrollTrigger": {
+          "scrub": false,
+          "start": "top 80%",
+          "toggleActions": "play none none reverse"
+        }
+      }
+    },
+    {
+      "id": "event-subtitle",
+      "type": "h2",
+      "style": {
+        "color": "var(--paragraphColor)",
+        "margin": "0 auto 32px auto",
+        "padding": "0 16px",
+        "fontSize": "15px",
+        "maxWidth": "460px",
+        "textAlign": "center",
+        "fontFamily": "var(--font-sub)",
+        "lineHeight": "1.6"
+      },
+      "props": {
+        "data": "{{sub_title}}"
+      },
+      "animation": {
+        "to": {
+          "y": 0,
+          "ease": "power2.out",
+          "opacity": 1,
+          "duration": 1
+        },
+        "from": {
+          "y": 40,
+          "opacity": 0
+        },
+        "preset": "fade-up",
+        "enabled": true,
+        "scrollTrigger": {
+          "scrub": false,
+          "start": "top 80%",
+          "toggleActions": "play none none reverse"
+        }
+      }
+    },
+    {
+      "id": "list-acara",
+      "type": "div",
+      "style": {
+        "width": "100%",
+        "margin": "0 auto 28px auto",
+        "maxWidth": "460px",
+        "boxSizing": "border-box"
+      },
+      "children": [
+        {
+          "id": "event-card",
+          "type": "div",
+          "style": {
+            "width": "100%",
+            "padding": "28px 22px 24px 22px",
+            "overflow": "hidden",
+            "position": "relative",
+            "boxShadow": "0 8px 24px rgba(0, 0, 0, 0.06)",
+            "boxSizing": "border-box",
+            "borderRadius": "15px",
+            "backgroundColor": "#ffffff"
+          },
+          "animation": {
+            "to": {
+              "y": 0,
+              "ease": "power2.out",
+              "opacity": 1,
+              "duration": 1
+            },
+            "from": {
+              "y": 60,
+              "opacity": 0
+            },
+            "preset": "fade-up",
+            "enabled": true,
+            "scrollTrigger": {
+              "scrub": false,
+              "start": "top 80%",
+              "toggleActions": "play none none reverse"
+            }
+          },
+          "children": [
+            {
+              "id": "event-bg-leaf-wrapper",
+              "type": "div",
+              "style": {
+                "top": "0",
+                "left": "0",
+                "width": "100%",
+                "height": "100%",
+                "overflow": "hidden",
+                "position": "absolute",
+                "pointerEvents": "none"
+              },
+              "children": [
+                {
+                  "id": "event-bg-leaf-container",
+                  "type": "div",
+                  "style": {
+                    "top": "20px",
+                    "left": "50%",
+                    "width": "150%",
+                    "opacity": "0.6",
+                    "position": "absolute",
+                    "transform": "translateX(-50%)"
+                  },
+                  "children": [
+                    {
+                      "id": "event-bg-leaf-img",
+                      "type": "img",
+                      "style": {
+                        "width": "100%",
+                        "height": "auto",
+                        "display": "block"
+                      },
+                      "props": {
+                        "alt": "bg-1",
+                        "src": "https://indoinvite.com/nikah/template/elegan-nature/bg-1.webp"
+                      }
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "id": "event-info-container",
+              "type": "div",
+              "style": {
+                "width": "100%",
+                "zIndex": "1",
+                "position": "relative",
+                "textAlign": "left"
+              },
+              "children": [
+                {
+                  "id": "event-name",
+                  "type": "h3",
+                  "style": {
+                    "color": "var(--paragraphColor)",
+                    "margin": "0",
+                    "fontSize": "34px",
+                    "fontStyle": "italic",
+                    "fontFamily": "var(--font-head)",
+                    "fontWeight": "600",
+                    "lineHeight": "1.2",
+                    "paddingBottom": "20px"
+                  },
+                  "props": {
+                    "data": "{{nama_acara}}"
+                  }
+                },
+                {
+                  "id": "event-day",
+                  "type": "h4",
+                  "style": {
+                    "color": "var(--paragraphColor)",
+                    "margin": "0 0 4px 0",
+                    "fontSize": "15px",
+                    "fontFamily": "var(--font-desc)",
+                    "fontWeight": "600"
+                  },
+                  "props": {
+                    "data": "{{hari_acara}}"
+                  }
+                },
+                {
+                  "id": "event-date-wrapper",
+                  "type": "div",
+                  "style": {
+                    "marginBottom": "20px"
+                  },
+                  "children": [
+                    {
+                      "id": "event-date",
+                      "type": "h5",
+                      "style": {
+                        "color": "var(--paragraphColor)",
+                        "margin": "0",
+                        "fontSize": "26px",
+                        "fontFamily": "var(--font-head)",
+                        "fontWeight": "600",
+                        "letterSpacing": "1px",
+                        "textTransform": "uppercase"
+                      },
+                      "props": {
+                        "data": "{{tanggal_acara}} {{bulan_acara}} {{tahun_acara}}"
+                      }
+                    }
+                  ]
+                },
+                {
+                  "id": "event-time",
+                  "type": "p",
+                  "style": {
+                    "color": "var(--paragraphColor)",
+                    "margin": "0 0 24px 0",
+                    "fontSize": "15px",
+                    "fontFamily": "var(--font-sub)",
+                    "fontWeight": "500"
+                  },
+                  "props": {
+                    "data": "{{jam_acara}}"
+                  }
+                }
+              ]
+            },
+            {
+              "id": "event-location-section",
+              "type": "div",
+              "style": {
+                "width": "75%",
+                "zIndex": "2",
+                "position": "relative",
+                "marginLeft": "auto"
+              },
+              "children": [
+                {
+                  "id": "event-ornaments-wrapper",
+                  "type": "div",
+                  "style": {
+                    "top": "0",
+                    "left": "0",
+                    "width": "100%",
+                    "height": "100%",
+                    "position": "absolute",
+                    "pointerEvents": "none"
+                  },
+                  "children": [
+                    {
+                      "id": "ornament-tree-3-wrapper",
+                      "type": "div",
+                      "style": {
+                        "top": "-10px",
+                        "left": "0",
+                        "width": "80%",
+                        "position": "absolute",
+                        "transform": "translateX(-30%)"
+                      },
+                      "children": [
+                        {
+                          "id": "ornament-tree-3-img",
+                          "type": "img",
+                          "style": {
+                            "width": "100%",
+                            "height": "auto",
+                            "animation": "smoothSwing 8s ease-in-out infinite",
+                            "transformOrigin": "52% 90%"
+                          },
+                          "props": {
+                            "alt": "tree-3",
+                            "src": "https://indoinvite.com/nikah/template/elegan-nature/tree-3.webp"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ornament-tree-1-wrapper",
+                      "type": "div",
+                      "style": {
+                        "top": "50%",
+                        "right": "0",
+                        "width": "70%",
+                        "position": "absolute",
+                        "transform": "translate(20%, -50%)"
+                      },
+                      "children": [
+                        {
+                          "id": "ornament-tree-1-img",
+                          "type": "img",
+                          "style": {
+                            "width": "100%",
+                            "height": "auto",
+                            "animation": "smoothSwing2 8s ease-in-out infinite",
+                            "transformOrigin": "50% 90%"
+                          },
+                          "props": {
+                            "alt": "tree-1",
+                            "src": "https://indoinvite.com/nikah/template/elegan-nature/tree-1.webp"
+                          }
+                        }
+                      ]
+                    },
+                    {
+                      "id": "ornament-orchid-wrapper",
+                      "type": "div",
+                      "style": {
+                        "left": "0",
+                        "width": "45%",
+                        "bottom": "14px",
+                        "position": "absolute",
+                        "transform": "translateX(-50%) scaleX(-1)"
+                      },
+                      "children": [
+                        {
+                          "id": "ornament-orchid-img",
+                          "type": "img",
+                          "style": {
+                            "width": "100%",
+                            "height": "auto",
+                            "animation": "smoothSwing 7s ease-in-out infinite",
+                            "transformOrigin": "20% 90%"
+                          },
+                          "props": {
+                            "alt": "orchid",
+                            "src": "https://indoinvite.com/nikah/template/elegan-nature/orchied.webp"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "id": "event-location-box",
+                  "type": "div",
+                  "style": {
+                    "gap": "14px",
+                    "display": "flex",
+                    "padding": "28px 18px",
+                    "position": "relative",
+                    "boxShadow": "0 2px 8px rgba(0, 0, 0, 0.04)",
+                    "textAlign": "left",
+                    "alignItems": "flex-start",
+                    "borderRadius": "18px",
+                    "flexDirection": "column",
+                    "backgroundColor": "var(--primaryColor)"
+                  },
+                  "children": [
+                    {
+                      "id": "event-map-pin",
+                      "type": "rawSvg",
+                      "style": {
+                        "width": "36px",
+                        "height": "36px",
+                        "display": "flex",
+                        "alignItems": "center",
+                        "justifyContent": "flex-start"
+                      },
+                      "rawSvgContent": "<svg class=\"map-pin\" version=\"1.1\" xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 560 560\" width=\"36\" height=\"36\"><g id=\"Layer_3\"><path fill=\"none\" stroke=\"#18181b\" stroke-width=\"22\" stroke-miterlimit=\"10\" d=\"M273.3,48.3c34.1,0,66.1,13.3,90.3,37.4c24.1,24.1,37.4,56.2,37.4,90.3c0,93.4-63.7,165.3-105.8,212.8c-4.4,4.9-8.5,9.6-12.3,14c-2.9,3.4-6.3,5.2-9.5,5.2c-4.1,0-7.4-2.8-9.4-5.2c-4.6-5.3-9.4-10.7-14.5-16.5c-20.4-23-43.5-49.1-63-80c-22.1-35-34.9-69.1-39.2-104.3c-4.8-39.7,6.8-79.6,31.9-109.4c22.5-26.7,53.5-42.4,87.3-44.2C268.7,48.4,271.1,48.3,273.3,48.3 M273.3,29.3c-2.6,0-5.2,0.1-7.8,0.2c-87.5,4.6-147.7,87.9-137.1,174.9c11.7,96.3,80.1,163.3,121.1,210.8c6.8,7.8,15.3,11.8,23.8,11.8c8.6,0,17.1-3.9,23.9-11.8C338.4,367.6,420,286.7,420,176C420,95,354.3,29.3,273.3,29.3L273.3,29.3z\"/><path fill=\"none\" stroke=\"#18181b\" stroke-width=\"20\" stroke-miterlimit=\"10\" d=\"M275.1,118c30.6,0,55.5,24.9,55.5,55.5S305.7,229,275.1,229s-55.5-24.9-55.5-55.5S244.5,118,275.1,118 M275.1,99c-41.1,0-74.5,33.3-74.5,74.5S234,248,275.1,248s74.5-33.3,74.5-74.5S316.2,99,275.1,99L275.1,99z\"/></g><g id=\"Layer_2\"><ellipse fill=\"rgba(0,0,0,0.15)\" cx=\"272.8\" cy=\"437.9\" rx=\"146.4\" ry=\"40.9\"/><ellipse fill=\"#18181b\" class=\"dot\" cx=\"273.6\" cy=\"437.9\" rx=\"63.1\" ry=\"17\"/></g></svg>"
+                    },
+                    {
+                      "id": "event-address",
+                      "type": "p",
+                      "style": {
+                        "color": "var(--paragraphColor)",
+                        "margin": "0",
+                        "fontSize": "14px",
+                        "wordBreak": "break-word",
+                        "fontFamily": "var(--font-desc)",
+                        "fontWeight": "400",
+                        "lineHeight": "1.5"
+                      },
+                      "props": {
+                        "data": "{{lokasi_acara}}"
+                      }
+                    },
+                    {
+                      "id": "event-maps-btn-wrapper",
+                      "type": "div",
+                      "style": {
+                        "width": "100%",
+                        "display": "flex",
+                        "marginTop": "4px",
+                        "justifyContent": "flex-start"
+                      },
+                      "children": [
+                        {
+                          "id": "event-maps-btn",
+                          "type": "a",
+                          "style": {
+                            "color": "#ffffff",
+                            "cursor": "pointer",
+                            "display": "inline-flex",
+                            "padding": "9px 18px",
+                            "fontSize": "12px",
+                            "boxShadow": "0 2px 4px rgba(0,0,0,0.1)",
+                            "alignItems": "center",
+                            "fontWeight": "500",
+                            "borderRadius": "14px",
+                            "justifyContent": "center",
+                            "textDecoration": "none",
+                            "backgroundColor": "var(--otherColor, #4A5D4E)"
+                          },
+                          "props": {
+                            "data": "{{tombol_acara}}",
+                            "href": "{{link_maps_acara}}",
+                            "target": "_blank"
+                          }
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

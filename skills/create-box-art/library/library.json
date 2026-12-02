@@ -1,0 +1,156 @@
+{
+  "assets": [
+    {
+      "name": "barok",
+      "aliases": [
+        "emas atas barok",
+        "ornamen barok",
+        "divider barok",
+        "fleur de lis divider"
+      ],
+      "url": "https://asset.elynk.co/media/upload/1793258280_barok.png",
+      "width": 928,
+      "height": 172,
+      "kind": "WIDE divider",
+      "desc": "Gold baroque divider: thin horizontal gold rod with spear tips at both ends, large ornate scroll/acanthus flourish and a fleur-de-lis rising from the centre. Visually RICH and tall in the middle.",
+      "usual_role": "Top divider above the subtitle / title of cover (sampul) sections.",
+      "raw_orientation": "Symmetric left-right. Fleur-de-lis points UP; do not flip unless the reference shows it upside down.",
+      "placement_notes": "img width 195-220px, height auto, margin '0 auto 14px auto', display block, pointerEvents none. Rendered height = width x 0.185 (220px -> ~41px)."
+    },
+    {
+      "name": "daurado1",
+      "aliases": [
+        "daurado",
+        "emas bawah",
+        "divider emas",
+        "diamond divider",
+        "emas polos"
+      ],
+      "url": "https://asset.elynk.co/media/upload/1793258295_daurado1.png",
+      "width": 624,
+      "height": 108,
+      "kind": "WIDE divider",
+      "desc": "Gold divider: thin horizontal gold rod with spear tips at both ends and a small diamond-shaped jewel with tiny curls in the centre. SIMPLE compared to barok; the centre piece is a diamond, not a fleur-de-lis.",
+      "usual_role": "Divider between the photo and the title (below photo), or a lighter top divider.",
+      "raw_orientation": "Symmetric left-right and top-bottom. Flipping scaleY(-1) is visually harmless.",
+      "placement_notes": "img width 195-210px, height auto, margin '0 auto 14px auto', display block. Rendered height = width x 0.173 (195px -> ~34px)."
+    },
+    {
+      "name": "bunga-cat-air-1",
+      "aliases": [
+        "bunga cat air",
+        "daun bunga",
+        "ornamen bunga",
+        "floral watercolor",
+        "ilustrasi bunga"
+      ],
+      "url": "https://asset.elynk.co/media/upload/1793234887_IlustrasiBungaCatAirElegan1.png",
+      "width": 280,
+      "height": 592,
+      "kind": "TALL half-vine",
+      "desc": "Watercolor vine cut in half: peach/orange round flower head at the TOP-LEFT, green leaves, main stem running down the RIGHT edge, a lower branch with yellow-orange leaves extending to the left at the bottom. Designed to sit at the edge of a section with the stem on the cut side.",
+      "usual_role": "Floral peeking out from behind a photo (cover/sampul), head rising above the photo.",
+      "raw_orientation": "Stem on the RIGHT edge, head upper-left. To place it on the photo's RIGHT side with the stem hidden behind the photo, flip: transform scaleX(-1) -> stem on the left (hidden), head and branches peek out to the right. To place it on the photo's LEFT side, use it unflipped (stem on right, hidden behind photo).",
+      "placement_notes": "Box: position absolute, width 140px, zIndex 1, pointerEvents none, anchor by BOTTOM (bottom -6px). Rendered height = width x 2.114 (140px -> ~296px) so it grows UPWARD past the top of a 265px photo. For the right side: right -78px + scaleX(-1). Optional sway: animation 'smoothSwing 8s ease-in-out infinite' with transformOrigin 'bottom center' on the img."
+    },
+    {
+      "name": "elegan-nature-bg-1",
+      "aliases": ["bg-1", "elegan nature bg", "watercolor landscape", "bg landscape"],
+      "url": "https://indoinvite.com/nikah/template/elegan-nature/bg-1.webp",
+      "width": 1440,
+      "height": 798,
+      "kind": "WIDE backdrop",
+      "desc": "Soft pale dusty-blue watercolor landscape (mountains, trees, two sailboats) fading to transparent at the bottom.",
+      "usual_role": "Subtle texture backdrop inside an event card (event-bg-leaf-wrapper) or box background.",
+      "raw_orientation": "Landscape, darker hills on left, sailboats on right.",
+      "placement_notes": "Inside card backdrop wrapper (position absolute, top 0, left 0, width 100%, height 100%, overflow hidden, pointerEvents none); inner container width 150%, left 50%, transform translateX(-50%), top 20px, opacity 0.6."
+    },
+    {
+      "name": "elegan-nature-tree-3",
+      "aliases": ["tree-3", "pohon biru", "blue tree", "tree 3"],
+      "url": "https://indoinvite.com/nikah/template/elegan-nature/tree-3.webp",
+      "width": 432,
+      "height": 534,
+      "kind": "SQUAREISH botanical tree",
+      "desc": "Soft pale dusty-blue watercolor tree canopy fading gently to transparent at the bottom trunk.",
+      "usual_role": "Left-side botanical ornament anchored behind an inset sub-card (e.g. event-location-section).",
+      "raw_orientation": "Full canopy centered, slightly denser on top-right.",
+      "placement_notes": "Anchored inside sub-card wrapper (event-location-section): top -10px, left 0, width 80%, transform translateX(-30%), pointerEvents none."
+    },
+    {
+      "name": "elegan-nature-tree-1",
+      "aliases": ["tree-1", "pohon pink", "peach tree", "tree 1"],
+      "url": "https://indoinvite.com/nikah/template/elegan-nature/tree-1.webp",
+      "width": 673,
+      "height": 837,
+      "kind": "SQUAREISH botanical tree",
+      "desc": "Soft blush/terracotta-rose watercolor tree canopy fading gently to transparent at the bottom trunk.",
+      "usual_role": "Right-side botanical ornament anchored behind an inset sub-card (e.g. event-location-section).",
+      "raw_orientation": "Full canopy centered.",
+      "placement_notes": "Anchored inside sub-card wrapper (event-location-section): top 50%, right 0, width 70%, transform translate(20%, -50%), pointerEvents none."
+    },
+    {
+      "name": "elegan-nature-orchied",
+      "aliases": ["orchied", "orchid", "anggrek", "bunga anggrek"],
+      "url": "https://indoinvite.com/nikah/template/elegan-nature/orchied.webp",
+      "width": 383,
+      "height": 473,
+      "kind": "SQUAREISH floral sprig",
+      "desc": "Dusty-mauve watercolor orchid/sweet-pea sprig leaning UP-RIGHT, with two leaves pointing left and stem base at bottom-left.",
+      "usual_role": "Accent sprig peeking out from the left edge of an inset sub-card or heading area.",
+      "raw_orientation": "Blossoms lean UP-RIGHT, stem base bottom-left. Use scaleX(-1) to make blossoms lean UP-LEFT while base anchors on the right/card edge.",
+      "placement_notes": "Anchored on sub-card left edge: left 0, bottom 14px, width 45%, transform translateX(-50%) scaleX(-1), pointerEvents none."
+    }
+  ],
+  "golden": [
+    {
+      "name": "c-sampul1-pill-floral",
+      "type": "component",
+      "component": "c-sampul",
+      "file": "golden/c-sampul1-pill-floral.json",
+      "notes": "Cover: barok divider on top, uppercase subtitle, pill-shaped photo (170x265, radius 200px, double ring, bottom fade) with tall watercolor floral anchored behind its right side, daurado divider below, big title and description."
+    },
+    {
+      "name": "c-story-ticket-card",
+      "type": "component",
+      "component": "c-story",
+      "file": "golden/c-story-ticket-card.json",
+      "notes": "Story editorial ticket card: left-aligned header (sub_title + uppercase title), offset solid shadow div (#d9ded9, top:12px, left:10px), cream card (#fdfbf7, border #e5dccf), watermark bg 'OUR STORY', flex row with left span ({{sub_judul_story}}) + right details ('CHAPTER {{sub_judul_story}}', {{judul_story}}, {{deskripsi_story}}), custom hex palette + font fallbacks, slide-up GSAP."
+    },
+    {
+      "name": "c-data-wanita-arch-card",
+      "type": "component",
+      "component": "c-data-wanita",
+      "file": "golden/c-data-wanita-arch-card.json",
+      "notes": "Bride framed arch card: 1px #d8d2c4 outer border, header with uppercase {{nama_wanita}} and borderBottom, tall arch photo (height 400px, borderRadius '160px 160px 0 0'), footer with borderTop, {{detail_wanita}}, and #d8d2c4 pill <a> button using inline flex <svg> + {{instagram_wanita}} inside props.data (not children)."
+    },
+    {
+      "name": "c-acara-elegan-nature",
+      "type": "component",
+      "component": "c-acara",
+      "file": "golden/c-acara-elegan-nature.json",
+      "notes": "Event card with italic heading/event-name, list-acara wrapper, white card with internal bg-1 backdrop, right-aligned inset event-location-section (width 75%, marginLeft auto) holding tree-3, tree-1, and flipped orchied ornaments anchored around the location box, custom map-pin rawSvg, and high-contrast CTA."
+    },
+    {
+      "name": "box-christmas-rich",
+      "type": "box",
+      "component": "box",
+      "file": "golden/box-christmas-rich.json",
+      "notes": "Rich multi-ornament 100vh box: base bg image, zIndex 35 centered flex overlay, 16 layered ornaments (repeat-y middle backdrop, top/bottom borders, mixBlendMode screen blinking lights SVG, mirrored swinging lamps/trees with scale '-1 1' & -4s phase offset, falling SVG snow, static hill/reindeer/gifts)."
+    },
+    {
+      "name": "box-cover-dark-lines",
+      "type": "box",
+      "component": "box",
+      "file": "golden/box-cover-dark-lines.json",
+      "notes": "Minimalist 100vh cover box: base {{image}} bg, zIndex 30 absolute flex-centered overlay, 3 custom ornaments (full-bleed rgba(0,0,0,0.45) dark tint zIndex 2 + top/bottom 2px centered vertical lines with GSAP fade-down)."
+    },
+    {
+      "name": "box-polos-clean",
+      "type": "box",
+      "component": "box",
+      "file": "golden/box-polos-clean.json",
+      "notes": "Plain content box (box polos): auto height minHeight 45vh base with bg image + #3b5b4f fallback, relative zIndex 20 overlay with padding 40px 20px and flex-start alignment, empty ornaments []."
+    }
+  ]
+}

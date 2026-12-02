@@ -1,0 +1,306 @@
+{
+  "base": {
+    "styles": {
+      "width": "100%",
+      "maxWidth": "100%",
+      "margin": "0 auto",
+      "position": "relative",
+      "height": "100vh",
+      "minHeight": "100vh",
+      "maxHeight": "100vh",
+      "overflow": "hidden",
+      "background": "url('https://asset.elynk.co/media/upload/1794985951_bg.webp') center / cover no-repeat",
+      "zIndex": "20"
+    },
+    "use_images": true,
+    "images": []
+  },
+  "overlay": {
+    "styles": {
+      "position": "relative",
+      "zIndex": "35",
+      "width": "100%",
+      "height": "100%",
+      "padding": "45px 28px 65px 28px",
+      "display": "flex",
+      "flexDirection": "column",
+      "justifyContent": "center",
+      "alignItems": "center",
+      "textAlign": "center",
+      "boxSizing": "border-box"
+    }
+  },
+  "ornaments": [
+    {
+      "type": "custom",
+      "style": {
+        "position": "absolute",
+        "top": "0",
+        "bottom": "0",
+        "left": "0",
+        "right": "0",
+        "width": "100%",
+        "height": "100%",
+        "backgroundImage": "url('https://asset.elynk.co/media/upload/1794983567_VG-Tengah1.webp')",
+        "backgroundPosition": "center center",
+        "backgroundSize": "100% auto",
+        "backgroundRepeat": "repeat-y",
+        "pointerEvents": "none",
+        "zIndex": "1"
+      },
+      "children": []
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "top": "0",
+        "left": "0",
+        "width": "100%",
+        "height": "auto",
+        "objectFit": "contain",
+        "pointerEvents": "none",
+        "zIndex": "2"
+      },
+      "url": "https://asset.elynk.co/media/upload/1794983505_VG-Atas1.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "0",
+        "left": "0",
+        "width": "100%",
+        "height": "auto",
+        "objectFit": "contain",
+        "pointerEvents": "none",
+        "zIndex": "2"
+      },
+      "url": "https://asset.elynk.co/media/upload/1794983529_VG-Bawah1.webp"
+    },
+    {
+      "type": "svg",
+      "style": {
+        "position": "absolute",
+        "top": "0",
+        "left": "0",
+        "width": "100%",
+        "zIndex": "3",
+        "pointerEvents": "none",
+        "mixBlendMode": "screen"
+      },
+      "svgContent": "<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' viewBox='0 0 390 260' preserveAspectRatio='xMidYMin meet' style='width:100%;height:auto;display:block'><image href='https://asset.elynk.co/media/upload/1793845544_lampu-kelip.webp' xlink:href='https://asset.elynk.co/media/upload/1793845544_lampu-kelip.webp' x='0' y='0' width='390' height='260' preserveAspectRatio='xMidYMin meet'><animate attributeName='opacity' values='0.25;1;0.25' keyTimes='0;0.5;1' calcMode='spline' keySplines='0.45 0 0.55 1;0.45 0 0.55 1' dur='2.2s' repeatCount='indefinite'/></image></svg>"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "top": "6px",
+        "left": "12px",
+        "width": "78px",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "1 1",
+        "transformOrigin": "top center",
+        "animation": "smoothSwing 8s ease-in-out infinite",
+        "pointerEvents": "none",
+        "zIndex": "4"
+      },
+      "url": "https://asset.elynk.co/media/upload/1794983442_lampu-chrismast.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "top": "6px",
+        "right": "12px",
+        "width": "78px",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "-1 1",
+        "transformOrigin": "top center",
+        "animation": "smoothSwing 8s ease-in-out -4s infinite",
+        "pointerEvents": "none",
+        "zIndex": "4"
+      },
+      "url": "https://asset.elynk.co/media/upload/1794983442_lampu-chrismast.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "top": "-38px",
+        "left": "-16px",
+        "width": "54%",
+        "maxWidth": "235px",
+        "height": "auto",
+        "objectFit": "contain",
+        "animation": "goyang1 5s linear infinite",
+        "pointerEvents": "none",
+        "zIndex": "5"
+      },
+      "url": "https://asset.elynk.co/media/upload/1795063627_pohon-salju-pojok-kanan.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "top": "-38px",
+        "right": "-16px",
+        "width": "52%",
+        "maxWidth": "225px",
+        "height": "auto",
+        "objectFit": "contain",
+        "animation": "goyang1 5s linear infinite",
+        "pointerEvents": "none",
+        "zIndex": "5"
+      },
+      "url": "https://asset.elynk.co/media/upload/1795063611_pohon-salju-pojokkiri.webp"
+    },
+    {
+      "type": "svg",
+      "style": {
+        "position": "absolute",
+        "top": "0",
+        "left": "0",
+        "width": "100%",
+        "height": "100%",
+        "zIndex": "6",
+        "pointerEvents": "none"
+      },
+      "svgContent": "<svg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='100%' height='100%' style='display:block'><defs><filter id='snowSoft' filterUnits='userSpaceOnUse' x='0' y='0' width='100%' height='100%'><feGaussianBlur stdDeviation='0.7'/></filter></defs><g filter='url(#snowSoft)'><circle cx='8.5%' cy='-4%' r='3.0' fill='#ffffff'><animate attributeName='cy' from='-4%' to='104%' dur='13.2s' begin='-3.1s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0.75;0.75;0' keyTimes='0;0.12;0.78;1' dur='13.2s' begin='-3.1s' repeatCount='indefinite'/><animate attributeName='cx' values='7.0%;10.0%;7.0%' keyTimes='0;0.5;1' calcMode='spline' keySplines='0.45 0 0.55 1;0.45 0 0.55 1' dur='5.4s' repeatCount='indefinite'/></circle><circle cx='24.8%' cy='-4%' r='3.8' fill='#ffffff'><animate attributeName='cy' from='-4%' to='104%' dur='14.8s' begin='-5.9s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0.82;0.82;0' keyTimes='0;0.12;0.78;1' dur='14.8s' begin='-5.9s' repeatCount='indefinite'/><animate attributeName='cx' values='23.1%;26.5%;23.1%' keyTimes='0;0.5;1' calcMode='spline' keySplines='0.45 0 0.55 1;0.45 0 0.55 1' dur='6.1s' repeatCount='indefinite'/></circle><circle cx='49.0%' cy='-4%' r='2.0' fill='#ffffff'><animate attributeName='cy' from='-4%' to='104%' dur='10.3s' begin='-9.4s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0.67;0.67;0' keyTimes='0;0.12;0.78;1' dur='10.3s' begin='-9.4s' repeatCount='indefinite'/></circle><circle cx='70.0%' cy='-4%' r='3.6' fill='#ffffff'><animate attributeName='cy' from='-4%' to='104%' dur='13.8s' begin='-1.3s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0.79;0.79;0' keyTimes='0;0.12;0.78;1' dur='13.8s' begin='-1.3s' repeatCount='indefinite'/></circle><circle cx='89.8%' cy='-4%' r='4.2' fill='#ffffff'><animate attributeName='cy' from='-4%' to='104%' dur='12.1s' begin='-7.7s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0.72;0.72;0' keyTimes='0;0.12;0.78;1' dur='12.1s' begin='-7.7s' repeatCount='indefinite'/></circle></g><g><svg x='-14%' y='4%' width='46' height='46' overflow='visible' opacity='0'><animate attributeName='x' values='-14%;56%;56%' keyTimes='0;0.40;1' dur='36s' begin='-1.0s' repeatCount='indefinite'/><animate attributeName='y' values='4%;86%;86%' keyTimes='0;0.40;1' dur='36s' begin='-1.0s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0.90;0.90;0;0' keyTimes='0;0.06;0.34;0.40;1' dur='36s' begin='-1.0s' repeatCount='indefinite'/><image href='https://asset.elynk.co/media/upload/1795064576_snow.webp' xlink:href='https://asset.elynk.co/media/upload/1795064576_snow.webp' x='0' y='0' width='46' height='46'><animateTransform attributeName='transform' type='rotate' from='0 23 23' to='360 23 23' dur='11s' repeatCount='indefinite'/></image></svg><svg x='110%' y='6%' width='48' height='48' overflow='visible' opacity='0'><animate attributeName='x' values='110%;40%;40%' keyTimes='0;0.38;1' dur='38s' begin='-19.0s' repeatCount='indefinite'/><animate attributeName='y' values='6%;88%;88%' keyTimes='0;0.38;1' dur='38s' begin='-19.0s' repeatCount='indefinite'/><animate attributeName='opacity' values='0;0.92;0.92;0;0' keyTimes='0;0.06;0.32;0.38;1' dur='38s' begin='-19.0s' repeatCount='indefinite'/><image href='https://asset.elynk.co/media/upload/1795064576_snow.webp' xlink:href='https://asset.elynk.co/media/upload/1795064576_snow.webp' x='0' y='0' width='48' height='48'><animateTransform attributeName='transform' type='rotate' from='360 24 24' to='0 24 24' dur='11.5s' repeatCount='indefinite'/></image></svg></g></svg>"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "45px",
+        "left": "30%",
+        "width": "50%",
+        "height": "auto",
+        "objectFit": "cover",
+        "pointerEvents": "none",
+        "zIndex": "2"
+      },
+      "url": "https://asset.elynk.co/media/upload/1794983207_salju-bukit.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "60px",
+        "left": "50%",
+        "transform": "translateX(-50%)",
+        "width": "25%",
+        "maxWidth": "155px",
+        "height": "auto",
+        "objectFit": "contain",
+        "pointerEvents": "none",
+        "zIndex": "11"
+      },
+      "url": "https://asset.elynk.co/media/upload/1795065130_rusa-kutub-emas.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "14px",
+        "left": "-42px",
+        "width": "48%",
+        "maxWidth": "215px",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "-1 1",
+        "transformOrigin": "bottom center",
+        "animation": "smoothSwing 8s ease-in-out infinite",
+        "pointerEvents": "none",
+        "zIndex": "8"
+      },
+      "url": "https://asset.elynk.co/media/upload/1794983243_ph-ntk.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "14px",
+        "right": "-42px",
+        "width": "48%",
+        "maxWidth": "215px",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "1 1",
+        "transformOrigin": "bottom center",
+        "animation": "smoothSwing 8s ease-in-out -4s infinite",
+        "pointerEvents": "none",
+        "zIndex": "8"
+      },
+      "url": "https://asset.elynk.co/media/upload/1794983243_ph-ntk.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "34px",
+        "left": "-18px",
+        "width": "38%",
+        "maxWidth": "170px",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "-1 1",
+        "transformOrigin": "bottom center",
+        "animation": "smoothSwing 8s ease-in-out infinite",
+        "pointerEvents": "none",
+        "zIndex": "9"
+      },
+      "url": "https://asset.elynk.co/media/upload/1795063810_pohon-natal-bersalju.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "34px",
+        "right": "-18px",
+        "width": "38%",
+        "maxWidth": "170px",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "1 1",
+        "transformOrigin": "bottom center",
+        "animation": "smoothSwing 8s ease-in-out -4s infinite",
+        "pointerEvents": "none",
+        "zIndex": "9"
+      },
+      "url": "https://asset.elynk.co/media/upload/1795063810_pohon-natal-bersalju.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "-12px",
+        "left": "-3%",
+        "width": "54%",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "-1 1",
+        "pointerEvents": "none",
+        "zIndex": "10"
+      },
+      "url": "https://asset.elynk.co/media/upload/1795063824_kado-salju.webp"
+    },
+    {
+      "type": "image",
+      "style": {
+        "position": "absolute",
+        "bottom": "-12px",
+        "right": "-3%",
+        "width": "54%",
+        "height": "auto",
+        "objectFit": "contain",
+        "scale": "1 1",
+        "pointerEvents": "none",
+        "zIndex": "10"
+      },
+      "url": "https://asset.elynk.co/media/upload/1795063824_kado-salju.webp"
+    }
+  ]
+}

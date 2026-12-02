@@ -1,0 +1,297 @@
+[
+  {
+    "id": "6",
+    "type": "div",
+    "children": [
+      {
+        "id": "div-1",
+        "type": "div",
+        "style": {
+          "display": "flex",
+          "flexDirection": "column",
+          "alignItems": "center",
+          "gap": "18px",
+          "width": "100%",
+          "maxWidth": "480px",
+          "margin": "0 auto",
+          "padding": "32px 24px",
+          "backgroundColor": "var(--secondaryColor)",
+          "borderRadius": "20px",
+          "border": "1px solid var(--otherColor)"
+        },
+        "animation": {
+          "enabled": true,
+          "preset": "fade-up",
+          "from": { "opacity": 0, "y": 60 },
+          "to": { "opacity": 1, "y": 0, "duration": 1, "ease": "power2.out" },
+          "scrollTrigger": {
+            "start": "top 80%",
+            "toggleActions": "play none none reverse",
+            "scrub": false,
+            "markers": false
+          }
+        },
+        "children": [
+          {
+            "id": "img-1",
+            "type": "img",
+            "style": {
+              "width": "210px",
+              "height": "260px",
+              "flexShrink": "0",
+              "objectFit": "cover",
+              "borderRadius": "999px",
+              "border": "3px solid var(--primaryColor)"
+            },
+            "props": {
+              "src": "{{foto_pria}}",
+              "alt": "{{nama_pria}}"
+            }
+          },
+          {
+            "id": "h1-1",
+            "type": "h1",
+            "style": {
+              "color": "var(--headingColor)",
+              "fontFamily": "var(--font-head)",
+              "fontSize": "36px",
+              "fontWeight": "600",
+              "lineHeight": "1.2",
+              "textAlign": "center",
+              "margin": "0"
+            },
+            "props": {
+              "data": "{{nama_pria}}"
+            }
+          },
+          {
+            "id": "p-1",
+            "type": "p",
+            "style": {
+              "color": "var(--paragraphColor)",
+              "fontFamily": "var(--font-desc)",
+              "fontSize": "15px",
+              "lineHeight": "1.65",
+              "textAlign": "center",
+              "margin": "0"
+            },
+            "props": {
+              "data": "{{detail_pria}}"
+            }
+          },
+          {
+            "id": "a-1",
+            "type": "a",
+            "style": {
+              "display": "inline-block",
+              "padding": "10px 20px",
+              "borderRadius": "999px",
+              "backgroundColor": "var(--primaryColor)",
+              "color": "var(--headingColor)",
+              "fontFamily": "var(--font-sub)",
+              "fontSize": "14px",
+              "textDecoration": "none"
+            },
+            "props": {
+              "href": "{{instagram_pria}}",
+              "target": "_blank",
+              "data": "{{instagram_pria}}"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "type": "div",
+    "children": [
+      {
+        "id": "sampul-content-wrapper",
+        "type": "div",
+        "style": {
+          "width": "100%",
+          "zIndex": "2",
+          "display": "flex",
+          "maxWidth": "480px",
+          "margin": "0 auto",
+          "position": "relative",
+          "alignItems": "center",
+          "flexDirection": "column"
+        },
+        "children": [
+          {
+            "id": "barok-ornament-top",
+            "type": "img",
+            "style": {
+              "width": "220px",
+              "height": "auto",
+              "flexShrink": "0",
+              "margin": "0 auto 14px auto",
+              "display": "block",
+              "opacity": "0.9",
+              "pointerEvents": "none"
+            },
+            "props": {
+              "alt": "Ornamen Atas",
+              "src": "{{image}}"
+            },
+            "animation": {
+              "enabled": true,
+              "preset": "fade-down",
+              "from": { "y": -30, "opacity": 0 },
+              "to": { "y": 0, "opacity": 0.9, "duration": 1.1, "ease": "power2.out" },
+              "scrollTrigger": {
+                "start": "top 85%",
+                "toggleActions": "play none none reverse",
+                "scrub": false
+              }
+            }
+          },
+          {
+            "id": "sampul-subtitle",
+            "type": "h3",
+            "style": {
+              "color": "var(--secondaryColor)",
+              "margin": "0 0 18px 0",
+              "fontSize": "18px",
+              "textAlign": "center",
+              "fontFamily": "var(--font-sub)",
+              "fontWeight": "600",
+              "letterSpacing": "2px",
+              "textTransform": "uppercase"
+            },
+            "props": {
+              "data": "{{sub_title}}"
+            }
+          },
+          {
+            "id": "sampul-photo-wrapper",
+            "type": "div",
+            "style": {
+              "width": "170px",
+              "height": "265px",
+              "margin": "0 auto 16px auto",
+              "display": "flex",
+              "position": "relative",
+              "alignItems": "center",
+              "justifyContent": "center"
+            },
+            "children": [
+              {
+                "id": "sampul-photo-frame",
+                "type": "div",
+                "style": {
+                  "width": "170px",
+                  "height": "265px",
+                  "zIndex": "2",
+                  "overflow": "hidden",
+                  "position": "relative",
+                  "border": "1.5px solid var(--primaryColor)",
+                  "outline": "2px solid var(--primaryColor)",
+                  "outlineOffset": "6px",
+                  "borderRadius": "200px",
+                  "boxShadow": "0 12px 28px rgba(0, 0, 0, 0.12)",
+                  "background": "url('{{sampul}}') center/cover no-repeat"
+                },
+                "children": [
+                  {
+                    "id": "sampul-bottom-gradient",
+                    "type": "div",
+                    "style": {
+                      "left": "0",
+                      "right": "0",
+                      "bottom": "0",
+                      "width": "100%",
+                      "height": "28%",
+                      "zIndex": "2",
+                      "opacity": "0.85",
+                      "position": "absolute",
+                      "background": "linear-gradient(to top, var(--primaryColor) 0%, rgba(255, 255, 255, 0) 100%)",
+                      "pointerEvents": "none"
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "sampul-floral-flip-box",
+                "type": "div",
+                "style": {
+                  "right": "-78px",
+                  "bottom": "-6px",
+                  "width": "140px",
+                  "zIndex": "1",
+                  "position": "absolute",
+                  "transform": "scaleX(-1)",
+                  "pointerEvents": "none"
+                },
+                "children": [
+                  {
+                    "id": "sampul-floral-ornament",
+                    "type": "img",
+                    "style": {
+                      "width": "100%",
+                      "height": "auto",
+                      "display": "block"
+                    },
+                    "props": {
+                      "alt": "Ornamen Bunga",
+                      "src": "{{image}}"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "sampul-divider-bottom",
+            "type": "img",
+            "style": {
+              "width": "195px",
+              "height": "auto",
+              "flexShrink": "0",
+              "margin": "0 auto 14px auto",
+              "display": "block",
+              "pointerEvents": "none"
+            },
+            "props": {
+              "alt": "Ornamen Bawah Foto",
+              "src": "{{image}}"
+            }
+          },
+          {
+            "id": "sampul-title",
+            "type": "h1",
+            "style": {
+              "color": "var(--headingColor)",
+              "margin": "4px 0 10px 0",
+              "fontSize": "42px",
+              "textAlign": "center",
+              "fontFamily": "var(--font-head)",
+              "lineHeight": "1.2"
+            },
+            "props": {
+              "data": "{{title}}"
+            }
+          },
+          {
+            "id": "sampul-desc",
+            "type": "p",
+            "style": {
+              "color": "var(--paragraphColor)",
+              "margin": "6px 0 12px 0",
+              "padding": "0 16px",
+              "fontSize": "15px",
+              "textAlign": "center",
+              "fontFamily": "var(--font-desc)",
+              "lineHeight": "1.6"
+            },
+            "props": {
+              "data": "{{description}}"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
